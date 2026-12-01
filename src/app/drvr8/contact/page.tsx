@@ -150,18 +150,23 @@ export default function Drvr8ContactPage() {
             </h2>
             <ul className="mt-4 space-y-3 text-base">
               <li>
+                <a href="https://photos.google.com/share/AF1QipPsMkXC1ZR9UNbB74Yvg8hHriS9ptY_ckqRareLH32TxRivUGXWeuf4GrfdaS7LYg/photo/AF1QipPvWdgDgs_kD3ekMyUr88uE5Rp-flGek44SHiqt?key=QVNhaTVPRmxEQmhrNVhjdGhtbTVrSjdSOWxFZThB" className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]">
+                  Download band group photo
+                </a>
+              </li>
+              <li>
                 <a href="/drvr8/last-chance-saloon-2026-09-04.png" download="DRVR8-band-photo.png" className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]">
-                  Download band photo
+                  Download band concert photo
                 </a>
               </li>
               <li>
                 <a href="/drvr8/drvr8-logo.png" download="DRVR8-train-logo.png" className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]">
-                  Download black-and-white logo
+                  Download DRVR.8 black and white train logo
                 </a>
               </li>
               <li>
                 <a href="/drvr8/drvr8-train-banner-logo.png" download="DRVR8-banner-logo.png" className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]">
-                  Download train banner logo
+                  Download DRVR.8 train banner logo
                 </a>
               </li>
               <li>

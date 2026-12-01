@@ -104,6 +104,20 @@ export default function Drvr8PhotosPage() {
               Slim’s Last Chance Saloon — Seattle, September 4, 2026
             </figcaption>
           </figure>
+          <figure className="mt-6">
+            <Image
+              src="/drvr8/andrew-bar-two-eleven-guitar.jpg"
+              alt="Andrew playing a white electric guitar at Bar Two Eleven, wearing a black hat and sunglasses."
+              width={2048}
+              height={1365}
+              quality={90}
+              sizes="(max-width: 496px) calc(100vw - 48px), 448px"
+              className="h-auto w-full"
+            />
+            <figcaption className="mt-3 text-sm text-neutral-700">
+              Andrew getting jangly on guitar at Bar Two Eleven
+            </figcaption>
+          </figure>
           <section className="mt-12 border-t border-neutral-200 pt-10">
             <h2 className="text-2xl font-semibold tracking-tight text-[#087f8c]">
               Logos
