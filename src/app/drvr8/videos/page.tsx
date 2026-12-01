@@ -144,6 +144,26 @@ export default function Drvr8VideosPage() {
 
         <div className="mt-10 space-y-12">
           <div className="space-y-10">
+            <section className="space-y-3">
+              <div className="text-center">
+                <h2 className="text-xl font-semibold tracking-tight text-[#087f8c]">
+                  Orange Crush
+                </h2>
+                <p className="mt-1 text-base leading-relaxed text-neutral-500">
+                  Bar Two Eleven · Bellingham, WA · November 14, 2026
+                </p>
+              </div>
+              <video
+                controls
+                playsInline
+                preload="metadata"
+                aria-label="DRVR.8 performing Orange Crush at Bar Two Eleven"
+                className="mx-auto h-auto w-full max-w-[300px] bg-black"
+              >
+                <source src="/drvr8/orange-crush-bar-two-eleven.mp4" type="video/mp4" />
+                <a href="/drvr8/orange-crush-bar-two-eleven.mp4">Watch Orange Crush</a>
+              </video>
+            </section>
             <VideoEmbed
               title="Pretty Persuasion"
               location="Slim’s Last Chance · Seattle, WA · September 4, 2026"

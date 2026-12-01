@@ -93,32 +93,6 @@ export default function Drvr8ContactPage() {
               <source src="/drvr8/central-saloon-the-one-i-love-promo.mp4" type="video/mp4" />
               <a href="/drvr8/central-saloon-the-one-i-love-promo.mp4">Watch the Central Saloon promo video</a>
             </video>
-            <a
-              href="https://www.youtube.com/watch?v=7euWw0VrBzo"
-              className="mt-8 inline-block text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
-            >
-              Watch a separate full-set recording of the inaugural gig at the Central Saloon
-            </a>
-            <a
-              href="https://www.youtube.com/watch?v=7euWw0VrBzo"
-              aria-label="Watch DRVR.8’s full inaugural set at the Central Saloon on YouTube"
-              className="group relative mx-auto mt-4 block aspect-video w-full max-w-[280px] overflow-hidden bg-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#087f8c]"
-            >
-              <Image
-                src="/drvr8/central-saloon-full-set-thumbnail.jpg"
-                alt="DRVR.8 performing onstage at the Central Saloon with the audience in the foreground."
-                fill
-                sizes="(max-width: 328px) calc(100vw - 48px), 280px"
-                className="object-cover"
-              />
-              <span aria-hidden="true" className="absolute inset-0 flex items-center justify-center">
-                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-black/75 text-white transition-colors group-hover:bg-[#087f8c] group-focus-visible:bg-[#087f8c]">
-                  <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor">
-                    <path d="M8 5v14l11-7z" />
-                  </svg>
-                </span>
-              </span>
-            </a>
           </section>
 
           <section className="mt-10 border-y border-neutral-200 py-8" aria-labelledby="booking">
@@ -167,11 +141,6 @@ export default function Drvr8ContactPage() {
               <li>
                 <a href="/drvr8/drvr8-train-banner-logo.png" download="DRVR8-banner-logo.png" className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]">
                   Download DRVR.8 train banner logo
-                </a>
-              </li>
-              <li>
-                <a href="https://photos.google.com/share/AF1QipPsMkXC1ZR9UNbB74Yvg8hHriS9ptY_ckqRareLH32TxRivUGXWeuf4GrfdaS7LYg?key=QVNhaTVPRmxEQmhrNVhjdGhtbTVrSjdSOWxFZThB" className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]">
-                  More band photos &amp; live videos
                 </a>
               </li>
             </ul>
