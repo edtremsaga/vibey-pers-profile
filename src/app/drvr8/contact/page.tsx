@@ -90,8 +90,8 @@ export default function Drvr8ContactPage() {
               aria-label="DRVR.8 Central Saloon performance promo"
               className="mx-auto mt-5 h-auto w-full max-w-[300px] bg-black"
             >
-              <source src="/drvr8/central-saloon-promo.mp4" type="video/mp4" />
-              <a href="/drvr8/central-saloon-promo.mp4">Watch the Central Saloon promo video</a>
+              <source src="/drvr8/central-saloon-the-one-i-love-promo.mp4" type="video/mp4" />
+              <a href="/drvr8/central-saloon-the-one-i-love-promo.mp4">Watch the Central Saloon promo video</a>
             </video>
             <a
               href="https://www.youtube.com/watch?v=7euWw0VrBzo"
