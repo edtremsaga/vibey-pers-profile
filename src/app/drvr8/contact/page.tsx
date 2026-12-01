@@ -64,6 +64,18 @@ export default function Drvr8ContactPage() {
           <h1 className="text-4xl font-semibold tracking-tight text-[#087f8c]">
             Booking &amp; Contact
           </h1>
+          <p className="mt-6 text-lg leading-relaxed text-neutral-700">
+            DRVR.8 is a Seattle-based, four-piece R.E.M. tribute band celebrating
+            the raw energy of their early I.R.S. years.
+          </p>
+          <div className="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-3 text-base">
+            <a
+              href="#booking"
+              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+            >
+              Booking contact
+            </a>
+          </div>
           <Image
             src="/drvr8/last-chance-saloon-2026-09-04.png"
             alt="All four members of DRVR.8 performing at Slim’s Last Chance Saloon in Seattle."
@@ -73,10 +85,6 @@ export default function Drvr8ContactPage() {
             priority
             className="mt-8 h-auto w-full"
           />
-          <p className="mt-6 text-lg leading-relaxed text-neutral-700">
-            DRVR.8 is a Seattle-based, four-piece R.E.M. tribute band celebrating
-            the raw energy of their early I.R.S. years.
-          </p>
 
           <section className="mt-10" aria-labelledby="live-video">
             <h2 id="live-video" className="text-2xl font-semibold tracking-tight text-[#087f8c]">
