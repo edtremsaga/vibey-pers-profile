@@ -25,10 +25,10 @@ export default function SlowMovingBirdSongsPage() {
   return (
     <SlowMovingBirdShell activePage="songs">
       <section className="mx-auto mt-8 w-full max-w-md">
-        <h1 className="mb-6 text-center text-4xl font-semibold tracking-tight text-[#087f8c]">
+        <h1 className="mb-6 text-center text-4xl font-semibold tracking-tight text-[#f6eedf]">
           Songs
         </h1>
-        <ol className="list-decimal space-y-3 pl-6 text-base leading-relaxed text-neutral-700">
+        <ol className="list-decimal space-y-3 pl-6 text-base leading-relaxed text-[#e7ddcb]">
           {songs.map((song) => (
             <li key={song} className="pl-1">
               {song}

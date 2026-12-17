@@ -95,7 +95,7 @@ export default function SlowMovingBirdPhotosPage() {
   return (
     <SlowMovingBirdShell activePage="photos">
       <section className="mx-auto mt-10 w-full max-w-xl text-center">
-        <h1 className="text-4xl font-semibold tracking-tight text-[#087f8c]">
+        <h1 className="text-4xl font-semibold tracking-tight text-[#f6eedf]">
           Live Shows
         </h1>
         {[
@@ -120,7 +120,7 @@ export default function SlowMovingBirdPhotosPage() {
           },
         ].map((show) => (
           <section key={show.title} className="mt-8">
-            <h2 className="text-xl font-semibold text-[#087f8c]">
+            <h2 className="text-xl font-semibold text-[#f6eedf]">
               {show.title}
             </h2>
             <div className="mt-6 space-y-8">
@@ -139,11 +139,11 @@ export default function SlowMovingBirdPhotosPage() {
           </section>
         ))}
 
-        <section className="mt-16 border-t border-[#d9d9d9] pt-12">
-          <h2 className="text-3xl font-semibold tracking-tight text-[#087f8c]">
+        <section className="mt-16 border-t border-[#51463c] pt-12">
+          <h2 className="text-3xl font-semibold tracking-tight text-[#f6eedf]">
             In the Studio
           </h2>
-          <p className="mt-2 text-lg text-[#555]">
+          <p className="mt-2 text-lg text-[#d8cbb9]">
             London Bridge Studio Summer 2026
           </p>
           <div className="mt-8 space-y-8">

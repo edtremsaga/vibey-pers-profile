@@ -10,8 +10,8 @@ const musicLinks = [
 export function SlowMovingBirdMusicLinks({ inline = false }: { inline?: boolean }) {
   return musicLinks.map(({ label, href }, index) => (
     <Fragment key={href}>
-      {index > 0 && (inline ? ", " : <span className="mx-2 text-neutral-300">·</span>)}
-      <a href={href} className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]">
+      {index > 0 && (inline ? ", " : <span className="mx-2 text-[#a99b89]">·</span>)}
+      <a href={href} className="text-[#8adbd0] underline underline-offset-4 hover:text-[#b6f0e8]">
         {label}
       </a>
     </Fragment>
@@ -42,7 +42,7 @@ export function SlowMovingBirdHeader({ activePage }: { activePage: ActivePage })
       />
       <nav
         aria-label="Slow Moving Bird"
-        className="mt-4 text-sm text-neutral-500"
+        className="mt-4 text-sm text-[#c7bbaa]"
       >
         {navItems.map((item, index) => (
           <span key={item.href}>
@@ -51,14 +51,14 @@ export function SlowMovingBirdHeader({ activePage }: { activePage: ActivePage })
               aria-current={item.page === activePage ? "page" : undefined}
               className={
                 item.page === activePage
-                  ? "text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
-                  : "text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+                  ? "text-[#8adbd0] underline underline-offset-4 hover:text-[#b6f0e8]"
+                  : "text-[#8adbd0] underline underline-offset-4 hover:text-[#b6f0e8]"
               }
             >
               {item.label}
             </a>
             {index < navItems.length - 1 ? (
-              <span className="mx-2 text-neutral-300">·</span>
+              <span className="mx-2 text-[#a99b89]">·</span>
             ) : null}
           </span>
         ))}
@@ -75,7 +75,7 @@ export function SlowMovingBirdShell({
   children: React.ReactNode;
 }) {
   return (
-    <main className="min-h-screen bg-white text-neutral-900">
+    <main className="min-h-screen bg-[#141210] text-[#f6eedf]">
       <div className="mx-auto max-w-2xl px-6 py-8 sm:py-10">
         <SlowMovingBirdHeader activePage={activePage} />
         {children}

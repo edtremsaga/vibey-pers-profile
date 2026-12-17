@@ -33,19 +33,19 @@ export default function SlowMovingBirdVideosPage() {
   return (
     <SlowMovingBirdShell activePage="videos">
       <section className="mx-auto mt-10 w-full max-w-xl text-center">
-        <h1 className="text-4xl font-semibold tracking-tight text-[#087f8c]">
+        <h1 className="text-4xl font-semibold tracking-tight text-[#f6eedf]">
           Videos
         </h1>
         <div className="mt-8 space-y-12">
           {videos.map((video) => (
             <article key={video.embedUrl}>
-              <h2 className="text-xl font-semibold tracking-tight text-[#087f8c]">
+              <h2 className="text-xl font-semibold tracking-tight text-[#f6eedf]">
                 {video.title}
               </h2>
-              <p className="mt-2 text-sm text-neutral-500">
+              <p className="mt-2 text-sm text-[#c7bbaa]">
                 {video.performance}
               </p>
-              <div className="mx-auto mt-4 aspect-[9/16] w-full max-w-[340px] overflow-hidden bg-neutral-100">
+              <div className="mx-auto mt-4 aspect-[9/16] w-full max-w-[340px] overflow-hidden bg-[#211d19]">
                 <iframe
                   src={video.embedUrl}
                   title={`${video.title} by Slow Moving Bird`}

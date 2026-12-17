@@ -12,7 +12,7 @@ export default function SlowMovingBirdContactPage() {
   return (
     <SlowMovingBirdShell activePage="contact">
       <section className="mx-auto mt-10 w-full max-w-xl text-center">
-        <h1 className="text-4xl font-semibold tracking-tight text-[#087f8c]">
+        <h1 className="text-4xl font-semibold tracking-tight text-[#f6eedf]">
           Booking &amp; Contact
         </h1>
 
@@ -26,7 +26,7 @@ export default function SlowMovingBirdContactPage() {
           className="mt-8 h-auto w-full"
         />
 
-        <div className="mx-auto mt-6 max-w-xl space-y-4 text-lg leading-relaxed text-neutral-700">
+        <div className="mx-auto mt-6 max-w-xl space-y-4 text-lg leading-relaxed text-[#e7ddcb]">
           <p>
             Slow Moving Bird is a Seattle band playing original melodic rock
             with roots in Springsteen, Wilco, and Pearl Jam.
@@ -34,7 +34,7 @@ export default function SlowMovingBirdContactPage() {
           <p>
             <a
               href="#booking-inquiries"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#8adbd0] underline underline-offset-4 hover:text-[#b6f0e8]"
             >
               Booking inquiries
             </a>
@@ -44,7 +44,7 @@ export default function SlowMovingBirdContactPage() {
         <section className="mt-10" aria-labelledby="promo-video">
           <h2
             id="promo-video"
-            className="text-2xl font-semibold tracking-tight text-[#087f8c]"
+            className="text-2xl font-semibold tracking-tight text-[#f6eedf]"
           >
             Promotional Video
           </h2>
@@ -59,7 +59,7 @@ export default function SlowMovingBirdContactPage() {
           </div>
           <a
             href="https://photos.google.com/share/AF1QipMUSCyjDpcWiJkC3JAnZU0vhKIx4Rv9i8WGP30iP1vWO5eX3kAVl-odGpIjBjKiAA?key=MndvWEFGTm04SEVjQzNOZncwYVJzc3p3U0E1c0Z3"
-            className="mt-5 inline-block text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+            className="mt-5 inline-block text-[#8adbd0] underline underline-offset-4 hover:text-[#b6f0e8]"
           >
             View more live performance photos and videos
           </a>
@@ -72,7 +72,7 @@ export default function SlowMovingBirdContactPage() {
               sizes="(max-width: 348px) calc(100vw - 48px), 300px"
               className="h-auto w-full"
             />
-            <figcaption className="mt-3 text-sm leading-relaxed text-neutral-500">
+            <figcaption className="mt-3 text-sm leading-relaxed text-[#c7bbaa]">
               Gabe Sheffer singing live at Slim’s Last Chance Saloon in Seattle ·
               October 28, 2026
             </figcaption>
@@ -80,44 +80,44 @@ export default function SlowMovingBirdContactPage() {
         </section>
 
         <section
-          className="mt-10 border-y border-neutral-200 py-8"
+          className="mt-10 border-y border-[#51463c] py-8"
           aria-labelledby="booking"
         >
           <h2
             id="booking"
-            className="text-2xl font-semibold tracking-tight text-[#087f8c]"
+            className="text-2xl font-semibold tracking-tight text-[#f6eedf]"
           >
             Book Slow Moving Bird
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-neutral-700">
+          <p className="mt-4 text-base leading-relaxed text-[#e7ddcb]">
             Available for 60-minute sets throughout the Seattle metro
             area. Venue shows, opening slots, co-bills, festivals, and select
             private events are welcome.
           </p>
-          <p id="booking-inquiries" className="mt-5 text-base leading-relaxed text-neutral-700">
+          <p id="booking-inquiries" className="mt-5 text-base leading-relaxed text-[#e7ddcb]">
             For booking and promoter inquiries, contact:
           </p>
-          <p className="mt-3 text-base text-neutral-700">
+          <p className="mt-3 text-base text-[#e7ddcb]">
             <strong>Gabe Sheffer</strong>
             <br />
             <a
               href="mailto:gabe.sheffer@gmail.com"
-              className="text-xl text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-xl text-[#8adbd0] underline underline-offset-4 hover:text-[#b6f0e8]"
             >
               gabe.sheffer@gmail.com
             </a>
           </p>
-          <p className="mt-4 text-base text-neutral-700">
+          <p className="mt-4 text-base text-[#e7ddcb]">
             <strong>Ed Tremblay</strong>
             <br />
             <a
               href="mailto:edtrem@outlook.com"
-              className="text-xl text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-xl text-[#8adbd0] underline underline-offset-4 hover:text-[#b6f0e8]"
             >
               edtrem@outlook.com
             </a>
           </p>
-          <p className="mt-5 text-base leading-relaxed text-neutral-600">
+          <p className="mt-5 text-base leading-relaxed text-[#d8cbb9]">
             Please include the venue, city, proposed date, set requirements, and
             any production details.
           </p>
@@ -126,7 +126,7 @@ export default function SlowMovingBirdContactPage() {
         <section className="mt-10" aria-labelledby="promo-materials">
           <h2
             id="promo-materials"
-            className="text-2xl font-semibold tracking-tight text-[#087f8c]"
+            className="text-2xl font-semibold tracking-tight text-[#f6eedf]"
           >
             Promotional Materials
           </h2>
@@ -135,7 +135,7 @@ export default function SlowMovingBirdContactPage() {
               <a
                 href="/slowmovingbird/slow-moving-bird-promo-photo.png"
                 download="Slow-Moving-Bird-band-photo.png"
-                className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+                className="text-[#8adbd0] underline underline-offset-4 hover:text-[#b6f0e8]"
               >
                 Download band photo
               </a>
@@ -144,7 +144,7 @@ export default function SlowMovingBirdContactPage() {
               <a
                 href="/slowmovingbird/smb-seattle-black-logo.png"
                 download="Slow-Moving-Bird-logo.png"
-                className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+                className="text-[#8adbd0] underline underline-offset-4 hover:text-[#b6f0e8]"
               >
                 Download band logo
               </a>
@@ -155,16 +155,16 @@ export default function SlowMovingBirdContactPage() {
         <section className="mt-10" aria-labelledby="music-social-contact">
           <h2
             id="music-social-contact"
-            className="text-2xl font-semibold tracking-tight text-[#087f8c]"
+            className="text-2xl font-semibold tracking-tight text-[#f6eedf]"
           >
             Music &amp; Social
           </h2>
           <p className="mt-4 text-base">
             <SlowMovingBirdMusicLinks />
-            <span className="mx-2 text-neutral-300">·</span>
+            <span className="mx-2 text-[#a99b89]">·</span>
             <a
               href="https://www.instagram.com/slowmovingbird.band/"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#8adbd0] underline underline-offset-4 hover:text-[#b6f0e8]"
             >
               Instagram
             </a>

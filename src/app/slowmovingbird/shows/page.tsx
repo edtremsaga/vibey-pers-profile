@@ -52,21 +52,21 @@ export default function SlowMovingBirdShowsPage() {
   return (
     <SlowMovingBirdShell activePage="shows">
       <section className="mx-auto mt-10 w-full max-w-xl">
-        <h1 className="text-center text-4xl font-semibold tracking-tight text-[#087f8c]">
+        <h1 className="text-center text-4xl font-semibold tracking-tight text-[#f6eedf]">
           Shows
         </h1>
 
         <section
-          className="mt-8 border-y border-neutral-200 py-8 text-center"
+          className="mt-8 border-y border-[#51463c] py-8 text-center"
           aria-labelledby="upcoming-shows"
         >
           <h2
             id="upcoming-shows"
-            className="text-2xl font-semibold tracking-tight text-[#087f8c]"
+            className="text-2xl font-semibold tracking-tight text-[#f6eedf]"
           >
             Upcoming Shows
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-neutral-600">
+          <p className="mt-4 text-base leading-relaxed text-[#d8cbb9]">
             No upcoming shows are currently scheduled. Check back soon for new
             dates.
           </p>
@@ -75,7 +75,7 @@ export default function SlowMovingBirdShowsPage() {
         <section className="mt-12" aria-labelledby="past-shows">
           <h2
             id="past-shows"
-            className="text-center text-3xl font-semibold tracking-tight text-[#087f8c]"
+            className="text-center text-3xl font-semibold tracking-tight text-[#f6eedf]"
           >
             Past Shows
           </h2>
@@ -90,18 +90,18 @@ export default function SlowMovingBirdShowsPage() {
                   sizes="(min-width: 640px) 272px, calc(100vw - 48px)"
                   className="h-auto w-full"
                 />
-                <h3 className="mt-5 text-xl font-semibold tracking-tight text-[#087f8c]">
+                <h3 className="mt-5 text-xl font-semibold tracking-tight text-[#f6eedf]">
                   {show.title}
                 </h3>
-                <dl className="mt-4 space-y-3 text-sm leading-relaxed text-neutral-700">
+                <dl className="mt-4 space-y-3 text-sm leading-relaxed text-[#e7ddcb]">
                   <div>
-                    <dt className="font-semibold text-neutral-900">Date and time</dt>
+                    <dt className="font-semibold text-[#f6eedf]">Date and time</dt>
                     <dd>
                       <time dateTime={show.dateTime}>{show.date}</time>
                     </dd>
                   </div>
                   <div>
-                    <dt className="font-semibold text-neutral-900">Venue</dt>
+                    <dt className="font-semibold text-[#f6eedf]">Venue</dt>
                     <dd>
                       {show.venue}
                       <br />
@@ -110,7 +110,7 @@ export default function SlowMovingBirdShowsPage() {
                   </div>
                   {show.details ? (
                     <div>
-                      <dt className="font-semibold text-neutral-900">Details</dt>
+                      <dt className="font-semibold text-[#f6eedf]">Details</dt>
                       <dd>{show.details}</dd>
                     </div>
                   ) : null}
