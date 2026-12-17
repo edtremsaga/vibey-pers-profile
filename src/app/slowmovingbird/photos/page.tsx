@@ -108,6 +108,12 @@ export default function SlowMovingBirdPhotosPage() {
                 width: 1080,
                 height: 690,
               },
+              {
+                src: "/slowmovingbird/photos/slow-moving-bird-slims-wide.png",
+                alt: "Wide view of Slow Moving Bird onstage beneath the Slim’s Last Chance mural",
+                width: 1158,
+                height: 584,
+              },
             ],
           },
           {
