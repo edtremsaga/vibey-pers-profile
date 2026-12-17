@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { SlowMovingBirdShell } from "../_components";
+import { SlowMovingBirdMusicLinks, SlowMovingBirdShell } from "../_components";
 
 export const metadata: Metadata = {
   title: "Slow Moving Bird Booking & Contact",
   description:
-    "Book Slow Moving Bird, a Seattle band performing 60-minute sets throughout the greater Seattle metro area. Videos, promotional materials, music, and booking contacts.",
+    "Book Slow Moving Bird, a Seattle band performing 60-minute sets throughout the Seattle metro area. Videos, promotional materials, music, and booking contacts.",
 };
 
 export default function SlowMovingBirdContactPage() {
@@ -29,13 +29,15 @@ export default function SlowMovingBirdContactPage() {
         <div className="mx-auto mt-6 max-w-xl space-y-4 text-lg leading-relaxed text-neutral-700">
           <p>
             Slow Moving Bird is a Seattle band playing original melodic rock
-            songs with roots in Springsteen, Wilco, and Pearl Jam.
+            with roots in Springsteen, Wilco, and Pearl Jam.
           </p>
           <p>
-            The band released <em>Once, In a Daydream...</em> in 2020 and is
-            finishing a new set of songs recorded at Seattle&apos;s venerable London
-            Bridge Studio. You can find Slow Moving Bird&apos;s music on Apple Music,
-            Spotify, and other streaming platforms.
+            <a
+              href="#booking-inquiries"
+              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+            >
+              Booking inquiries
+            </a>
           </p>
         </div>
 
@@ -88,11 +90,11 @@ export default function SlowMovingBirdContactPage() {
             Book Slow Moving Bird
           </h2>
           <p className="mt-4 text-base leading-relaxed text-neutral-700">
-            Available for 60-minute sets throughout the greater Seattle metro
+            Available for 60-minute sets throughout the Seattle metro
             area. Venue shows, opening slots, co-bills, festivals, and select
             private events are welcome.
           </p>
-          <p className="mt-5 text-base leading-relaxed text-neutral-700">
+          <p id="booking-inquiries" className="mt-5 text-base leading-relaxed text-neutral-700">
             For booking and promoter inquiries, contact:
           </p>
           <p className="mt-3 text-base text-neutral-700">
@@ -140,7 +142,7 @@ export default function SlowMovingBirdContactPage() {
             </li>
             <li>
               <a
-                href="/slowmovingbird/slow-moving-bird-promo-logo.png"
+                href="/slowmovingbird/smb-seattle-black-logo.png"
                 download="Slow-Moving-Bird-logo.png"
                 className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
               >
@@ -158,22 +160,10 @@ export default function SlowMovingBirdContactPage() {
             Music &amp; Social
           </h2>
           <p className="mt-4 text-base">
-            <a
-              href="https://music.apple.com/us/album/once-in-a-daydream/1542117499"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
-            >
-              Apple Music
-            </a>
+            <SlowMovingBirdMusicLinks />
             <span className="mx-2 text-neutral-300">·</span>
             <a
-              href="https://open.spotify.com/artist/1kcw9lACARZIdln9Dx2YDz"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
-            >
-              Spotify
-            </a>
-            <span className="mx-2 text-neutral-300">·</span>
-            <a
-              href="https://www.instagram.com/slowmovingbirdband/"
+              href="https://www.instagram.com/slowmovingbird.band/"
               className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
             >
               Instagram

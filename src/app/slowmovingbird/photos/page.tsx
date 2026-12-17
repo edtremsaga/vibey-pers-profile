@@ -100,6 +100,17 @@ export default function SlowMovingBirdPhotosPage() {
         </h1>
         {[
           {
+            title: "Slim’s Last Chance — Seattle, October 28, 2026",
+            photos: [
+              {
+                src: "/slowmovingbird/photos/slow-moving-bird-slims-live.png",
+                alt: "Slow Moving Bird performing live at Slim’s Last Chance Saloon in Seattle",
+                width: 1080,
+                height: 690,
+              },
+            ],
+          },
+          {
             title: "Orient Express — Seattle, Summer 2026",
             photos: photos.slice(0, 3),
           },

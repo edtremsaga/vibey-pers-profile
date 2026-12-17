@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { SlowMovingBirdShell } from "./_components";
+import Image from "next/image";
+import { SlowMovingBirdMusicLinks, SlowMovingBirdShell } from "./_components";
 
 export const metadata: Metadata = {
   title: "Slow Moving Bird",
@@ -11,6 +12,22 @@ export const metadata: Metadata = {
 export default function SlowMovingBirdPage() {
   return (
     <SlowMovingBirdShell activePage="home">
+      <div className="mx-auto mt-8 w-full max-w-xl text-center">
+        <Image
+          src="/slowmovingbird/photos/slow-moving-bird-home-live.png"
+          alt="Slow Moving Bird performing live with saxophone, guitars, and drums"
+          width={1262}
+          height={986}
+          sizes="(min-width: 624px) 576px, calc(100vw - 48px)"
+          className="h-auto w-full"
+        />
+        <a
+          href="/slowmovingbird/contact#promo-video"
+          className="mt-4 inline-block text-lg font-semibold text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+        >
+          Watch us live
+        </a>
+      </div>
       <section className="mx-auto mt-10 w-full max-w-xl text-center">
         <h1 className="text-4xl font-semibold tracking-tight text-[#087f8c]">
           About the Band
@@ -21,10 +38,10 @@ export default function SlowMovingBirdPage() {
             with roots in Springsteen, Wilco, and Pearl Jam.
           </p>
           <p>
-            The band released Once, In a Daydream... in 2020 and has recorded
-            new songs at Seattle’s London Bridge Studio for a second album,
-            coming soon. You can find their music on Apple Music, Spotify, and
-            other streaming platforms.
+            The band released Once, In a Daydream in 2020. SMB has finished
+            recording a new album at Seattle’s London Bridge Studio, due for an
+            early 2027 release. You can find our music on{" "}
+            <SlowMovingBirdMusicLinks inline />, and other streaming platforms.
           </p>
         </div>
         <section className="mx-auto mt-8 max-w-md" aria-labelledby="music-social">
@@ -35,22 +52,10 @@ export default function SlowMovingBirdPage() {
             Music &amp; Social
           </h2>
           <p className="mt-4 text-base">
-            <a
-              href="https://music.apple.com/us/album/once-in-a-daydream/1542117499"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
-            >
-              Apple Music
-            </a>
+            <SlowMovingBirdMusicLinks />
             <span className="mx-2 text-neutral-300">·</span>
             <a
-              href="https://open.spotify.com/artist/1kcw9lACARZIdln9Dx2YDz"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
-            >
-              Spotify
-            </a>
-            <span className="mx-2 text-neutral-300">·</span>
-            <a
-              href="https://www.instagram.com/slowmovingbirdband/"
+              href="https://www.instagram.com/slowmovingbird.band/"
               className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
             >
               Instagram
@@ -86,11 +91,11 @@ export default function SlowMovingBirdPage() {
             </div>
             <div>
               <dt className="font-semibold text-neutral-900">Fritz Marial</dt>
-              <dd>Bass Guitar (Recording)</dd>
+              <dd>Bass Guitar</dd>
             </div>
             <div>
               <dt className="font-semibold text-neutral-900">Ed Tremblay</dt>
-              <dd>Bass Guitar (Live Shows)</dd>
+              <dd>Bass Guitar</dd>
             </div>
             <div>
               <dt className="font-semibold text-neutral-900">Brian Compton</dt>

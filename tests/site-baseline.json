@@ -240,7 +240,7 @@
   },
   "/slowmovingbird": {
     "title": "Slow Moving Bird",
-    "text": "Home · Shows · Videos · Photos · Songs · Contact About the Band Slow Moving Bird is a Seattle band playing big, melodic rock songs with roots in Springsteen, Wilco, and Pearl Jam. The band released Once, In a Daydream... in 2020 and has recorded new songs at Seattle’s London Bridge Studio for a second album, coming soon. You can find their music on Apple Music, Spotify, and other streaming platforms. Music & Social Apple Music · Spotify · Instagram Band Members Gabe Sheffer Rhythm Guitar/Vocals/Songwriter Josh Cohen Lead Guitar/Backing Vocals Neel Blair Piano/Keys/Organ Paul Berkelhamer Sax/Keys Andrew Zimmerman Slide Guitar Fritz Marial Bass Guitar (Recording) Ed Tremblay Bass Guitar (Live Shows) Brian Compton Drums/Percussion",
+    "text": "Home · Shows · Videos · Photos · Songs · Contact Watch us live About the Band Slow Moving Bird is a Seattle band playing big, melodic rock songs with roots in Springsteen, Wilco, and Pearl Jam. The band released Once, In a Daydream in 2020. SMB has finished recording a new album at Seattle’s London Bridge Studio, due for an early 2027 release. You can find our music on Apple Music , Spotify , YouTube , and other streaming platforms. Music & Social Apple Music · Spotify · YouTube · Instagram Band Members Gabe Sheffer Rhythm Guitar/Vocals/Songwriter Josh Cohen Lead Guitar/Backing Vocals Neel Blair Piano/Keys/Organ Paul Berkelhamer Sax/Keys Andrew Zimmerman Slide Guitar Fritz Marial Bass Guitar Ed Tremblay Bass Guitar Brian Compton Drums/Percussion",
     "links": [
       "/slowmovingbird",
       "/slowmovingbird/shows",
@@ -248,14 +248,23 @@
       "/slowmovingbird/photos",
       "/slowmovingbird/songs",
       "/slowmovingbird/contact",
+      "/slowmovingbird/contact#promo-video",
       "https://music.apple.com/us/album/once-in-a-daydream/1542117499",
       "https://open.spotify.com/artist/1kcw9lACARZIdln9Dx2YDz",
-      "https://www.instagram.com/slowmovingbirdband/"
+      "https://www.youtube.com/channel/UCAgDOpo7J8Ji5A2En1Jsu_w",
+      "https://music.apple.com/us/album/once-in-a-daydream/1542117499",
+      "https://open.spotify.com/artist/1kcw9lACARZIdln9Dx2YDz",
+      "https://www.youtube.com/channel/UCAgDOpo7J8Ji5A2En1Jsu_w",
+      "https://www.instagram.com/slowmovingbird.band/"
     ],
     "images": [
       {
-        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-logo-full.jpg&w=3840&q=75",
+        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-seattle-black-logo.png&w=3840&q=75",
         "alt": "Slow Moving Bird"
+      },
+      {
+        "src": "/_next/image?url=%2Fslowmovingbird%2Fphotos%2Fslow-moving-bird-home-live.png&w=3840&q=75",
+        "alt": "Slow Moving Bird performing live with saxophone, guitars, and drums"
       }
     ],
     "embeds": [],
@@ -274,7 +283,7 @@
     ],
     "images": [
       {
-        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-logo-full.jpg&w=3840&q=75",
+        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-seattle-black-logo.png&w=3840&q=75",
         "alt": "Slow Moving Bird"
       },
       {
@@ -306,7 +315,7 @@
     ],
     "images": [
       {
-        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-logo-full.jpg&w=3840&q=75",
+        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-seattle-black-logo.png&w=3840&q=75",
         "alt": "Slow Moving Bird"
       }
     ],
@@ -320,7 +329,7 @@
   },
   "/slowmovingbird/photos": {
     "title": "Slow Moving Bird Photos",
-    "text": "Home · Shows · Videos · Photos · Songs · Contact Live Shows Orient Express — Seattle, Summer 2026 Seamonster Lounge — Seattle, Spring 2026 In the Studio London Bridge Studio Summer 2026",
+    "text": "Home · Shows · Videos · Photos · Songs · Contact Live Shows Slim’s Last Chance — Seattle, October 28, 2026 Orient Express — Seattle, Summer 2026 Seamonster Lounge — Seattle, Spring 2026 In the Studio London Bridge Studio Summer 2026",
     "links": [
       "/slowmovingbird",
       "/slowmovingbird/shows",
@@ -331,8 +340,12 @@
     ],
     "images": [
       {
-        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-logo-full.jpg&w=3840&q=75",
+        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-seattle-black-logo.png&w=3840&q=75",
         "alt": "Slow Moving Bird"
+      },
+      {
+        "src": "/_next/image?url=%2Fslowmovingbird%2Fphotos%2Fslow-moving-bird-slims-live.png&w=3840&q=75",
+        "alt": "Slow Moving Bird performing live at Slim’s Last Chance Saloon in Seattle"
       },
       {
         "src": "/_next/image?url=%2Fslowmovingbird%2Fphotos%2Fslow-moving-bird-live-band.png&w=3840&q=75",
@@ -403,7 +416,7 @@
     ],
     "images": [
       {
-        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-logo-full.jpg&w=3840&q=75",
+        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-seattle-black-logo.png&w=3840&q=75",
         "alt": "Slow Moving Bird"
       }
     ],
@@ -412,7 +425,7 @@
   },
   "/slowmovingbird/contact": {
     "title": "Slow Moving Bird Booking & Contact",
-    "text": "Home · Shows · Videos · Photos · Songs · Contact Booking & Contact Slow Moving Bird is a Seattle band playing original melodic rock songs with roots in Springsteen, Wilco, and Pearl Jam. The band released Once, In a Daydream... in 2020 and is finishing a new set of songs recorded at Seattle's venerable London Bridge Studio. You can find Slow Moving Bird's music on Apple Music, Spotify, and other streaming platforms. Promotional Video View more live performance photos and videos Gabe Sheffer singing live at Slim’s Last Chance Saloon in Seattle · October 28, 2026 Book Slow Moving Bird Available for 60-minute sets throughout the greater Seattle metro area. Venue shows, opening slots, co-bills, festivals, and select private events are welcome. For booking and promoter inquiries, contact: Gabe Sheffer gabe.sheffer@gmail.com Ed Tremblay edtrem@outlook.com Please include the venue, city, proposed date, set requirements, and any production details. Promotional Materials Download band photo Download band logo Music & Social Apple Music · Spotify · Instagram",
+    "text": "Home · Shows · Videos · Photos · Songs · Contact Booking & Contact Slow Moving Bird is a Seattle band playing original melodic rock with roots in Springsteen, Wilco, and Pearl Jam. Booking inquiries Promotional Video View more live performance photos and videos Gabe Sheffer singing live at Slim’s Last Chance Saloon in Seattle · October 28, 2026 Book Slow Moving Bird Available for 60-minute sets throughout the Seattle metro area. Venue shows, opening slots, co-bills, festivals, and select private events are welcome. For booking and promoter inquiries, contact: Gabe Sheffer gabe.sheffer@gmail.com Ed Tremblay edtrem@outlook.com Please include the venue, city, proposed date, set requirements, and any production details. Promotional Materials Download band photo Download band logo Music & Social Apple Music · Spotify · YouTube · Instagram",
     "links": [
       "/slowmovingbird",
       "/slowmovingbird/shows",
@@ -420,18 +433,20 @@
       "/slowmovingbird/photos",
       "/slowmovingbird/songs",
       "/slowmovingbird/contact",
+      "#booking-inquiries",
       "https://photos.google.com/share/AF1QipMUSCyjDpcWiJkC3JAnZU0vhKIx4Rv9i8WGP30iP1vWO5eX3kAVl-odGpIjBjKiAA?key=MndvWEFGTm04SEVjQzNOZncwYVJzc3p3U0E1c0Z3",
       "mailto:gabe.sheffer@gmail.com",
       "mailto:edtrem@outlook.com",
       "/slowmovingbird/slow-moving-bird-promo-photo.png",
-      "/slowmovingbird/slow-moving-bird-promo-logo.png",
+      "/slowmovingbird/smb-seattle-black-logo.png",
       "https://music.apple.com/us/album/once-in-a-daydream/1542117499",
       "https://open.spotify.com/artist/1kcw9lACARZIdln9Dx2YDz",
-      "https://www.instagram.com/slowmovingbirdband/"
+      "https://www.youtube.com/channel/UCAgDOpo7J8Ji5A2En1Jsu_w",
+      "https://www.instagram.com/slowmovingbird.band/"
     ],
     "images": [
       {
-        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-logo-full.jpg&w=3840&q=75",
+        "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-seattle-black-logo.png&w=3840&q=75",
         "alt": "Slow Moving Bird"
       },
       {
