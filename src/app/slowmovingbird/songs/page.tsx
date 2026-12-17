@@ -10,7 +10,7 @@ const songs = [
   "Who Killed Biggie Smalls",
   "Miss Communication",
   "49",
-  "Penitentiary",
+  "Penitentiary (written by Houndmouth)",
   "A Country That Makes No Sense",
   "The Pawns That Punish The King",
   "Level Set",
