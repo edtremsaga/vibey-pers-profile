@@ -6,6 +6,18 @@ export const metadata: Metadata = {
   title: "Slow Moving Bird",
   description:
     "Slow Moving Bird is a rock band exploring the trials, tribulations, and quiet victories of life in America.",
+  openGraph: {
+    type: "website",
+    url: "https://slowmovingbird.band/",
+    images: [
+      {
+        url: "https://slowmovingbird.band/slowmovingbird/slow-moving-bird-sharing.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Slow Moving Bird Seattle logo with a cream bird skull and red lettering",
+      },
+    ],
+  },
 };
 
 
