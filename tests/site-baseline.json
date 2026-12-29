@@ -272,7 +272,7 @@
   },
   "/slowmovingbird/shows": {
     "title": "Slow Moving Bird Shows",
-    "text": "Home · Shows · Videos · Photos · Songs · Contact Shows Upcoming Shows No upcoming shows are currently scheduled. Check back soon for new dates. Past Shows Slow Moving Bird at Slim’s Last Chance Date and time Wednesday, October 28, 2026 · 9 PM Venue Slim’s Last Chance 5606 1st Ave S, Seattle, WA Details Ages 21 and over Slow Moving Bird at Orient Express Lounge Date and time Friday, July 10, 2026 · 10 PM Venue Orient Express Lounge 2963 4th Ave S, Seattle, WA 98134 Slow Moving Bird at SeaMonster Lounge Date and time Wednesday, May 6, 2026 · Doors 7 PM · Show 7:30 PM Venue SeaMonster Lounge 2202 N 45th St, Seattle, WA",
+    "text": "Home · Shows · Videos · Photos · Songs · Contact Shows Upcoming Shows Slow Moving Bird at Fast Fashion Brewery Date and time Friday, January 29, 2027 · 9 PM Venue Fast Fashion Brewery SoDo, Seattle Past Shows Slow Moving Bird at Slim’s Last Chance Date and time Wednesday, October 28, 2026 · 9 PM Venue Slim’s Last Chance 5606 1st Ave S, Seattle, WA Details Ages 21 and over Slow Moving Bird at Orient Express Lounge Date and time Friday, July 10, 2026 · 10 PM Venue Orient Express Lounge 2963 4th Ave S, Seattle, WA 98134 Slow Moving Bird at SeaMonster Lounge Date and time Wednesday, May 6, 2026 · Doors 7 PM · Show 7:30 PM Venue SeaMonster Lounge 2202 N 45th St, Seattle, WA",
     "links": [
       "/slowmovingbird",
       "/slowmovingbird/shows",
@@ -285,6 +285,10 @@
       {
         "src": "/_next/image?url=%2Fslowmovingbird%2Fsmb-seattle-black-logo.png&w=3840&q=75",
         "alt": "Slow Moving Bird"
+      },
+      {
+        "src": "/_next/image?url=%2Fslowmovingbird%2Fslow-moving-bird-fast-fashion-january-29-2027.png&w=3840&q=75",
+        "alt": "Black concert poster with the Slow Moving Bird logo outlined in white."
       },
       {
         "src": "/_next/image?url=%2Fslowmovingbird%2Fslow-moving-bird-slims-october-28-2026.png%3Fv%3D2&w=3840&q=75",

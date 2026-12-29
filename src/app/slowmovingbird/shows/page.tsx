@@ -8,7 +8,32 @@ export const metadata: Metadata = {
     "Upcoming and past live shows from Slow Moving Bird in Seattle.",
 };
 
-const pastShows = [
+type Show = {
+  title: string;
+  poster: string;
+  posterAlt: string;
+  width: number;
+  height: number;
+  dateTime: string;
+  date: string;
+  venue: string;
+  address: string;
+  details?: string;
+};
+
+const upcomingShow: Show = {
+  title: "Slow Moving Bird at Fast Fashion Brewery",
+  poster: "/slowmovingbird/slow-moving-bird-fast-fashion-january-29-2027.png",
+  posterAlt: "Black concert poster with the Slow Moving Bird logo outlined in white.",
+  width: 1086,
+  height: 1448,
+  dateTime: "2027-01-29T21:00:00-08:00",
+  date: "Friday, January 29, 2027 · 9 PM",
+  venue: "Fast Fashion Brewery",
+  address: "SoDo, Seattle",
+};
+
+const pastShows: Show[] = [
   {
     title: "Slow Moving Bird at Slim’s Last Chance",
     poster: "/slowmovingbird/slow-moving-bird-slims-october-28-2026.png?v=2",
@@ -48,6 +73,46 @@ const pastShows = [
   },
 ];
 
+function ShowCard({ show, sizes }: { show: Show; sizes: string }) {
+  return (
+    <article className="text-center">
+      <Image
+        src={show.poster}
+        alt={show.posterAlt}
+        width={show.width}
+        height={show.height}
+        sizes={sizes}
+        className="h-auto w-full"
+      />
+      <h3 className="mt-5 text-xl font-semibold tracking-tight text-[#f6eedf]">
+        {show.title}
+      </h3>
+      <dl className="mt-4 space-y-3 text-sm leading-relaxed text-[#e7ddcb]">
+        <div>
+          <dt className="font-semibold text-[#f6eedf]">Date and time</dt>
+          <dd>
+            <time dateTime={show.dateTime}>{show.date}</time>
+          </dd>
+        </div>
+        <div>
+          <dt className="font-semibold text-[#f6eedf]">Venue</dt>
+          <dd>
+            {show.venue}
+            <br />
+            {show.address}
+          </dd>
+        </div>
+        {show.details ? (
+          <div>
+            <dt className="font-semibold text-[#f6eedf]">Details</dt>
+            <dd>{show.details}</dd>
+          </div>
+        ) : null}
+      </dl>
+    </article>
+  );
+}
+
 export default function SlowMovingBirdShowsPage() {
   return (
     <SlowMovingBirdShell activePage="shows">
@@ -66,10 +131,12 @@ export default function SlowMovingBirdShowsPage() {
           >
             Upcoming Shows
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-[#d8cbb9]">
-            No upcoming shows are currently scheduled. Check back soon for new
-            dates.
-          </p>
+          <div className="mx-auto mt-6 w-full max-w-xs">
+            <ShowCard
+              show={upcomingShow}
+              sizes="(min-width: 368px) 320px, calc(100vw - 48px)"
+            />
+          </div>
         </section>
 
         <section className="mt-12" aria-labelledby="past-shows">
@@ -81,41 +148,11 @@ export default function SlowMovingBirdShowsPage() {
           </h2>
           <div className="mt-8 grid gap-x-8 gap-y-12 sm:grid-cols-2">
             {pastShows.map((show) => (
-              <article key={show.poster} className="text-center">
-                <Image
-                  src={show.poster}
-                  alt={show.posterAlt}
-                  width={show.width}
-                  height={show.height}
-                  sizes="(min-width: 640px) 272px, calc(100vw - 48px)"
-                  className="h-auto w-full"
-                />
-                <h3 className="mt-5 text-xl font-semibold tracking-tight text-[#f6eedf]">
-                  {show.title}
-                </h3>
-                <dl className="mt-4 space-y-3 text-sm leading-relaxed text-[#e7ddcb]">
-                  <div>
-                    <dt className="font-semibold text-[#f6eedf]">Date and time</dt>
-                    <dd>
-                      <time dateTime={show.dateTime}>{show.date}</time>
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-semibold text-[#f6eedf]">Venue</dt>
-                    <dd>
-                      {show.venue}
-                      <br />
-                      {show.address}
-                    </dd>
-                  </div>
-                  {show.details ? (
-                    <div>
-                      <dt className="font-semibold text-[#f6eedf]">Details</dt>
-                      <dd>{show.details}</dd>
-                    </div>
-                  ) : null}
-                </dl>
-              </article>
+              <ShowCard
+                key={show.poster}
+                show={show}
+                sizes="(min-width: 640px) 272px, calc(100vw - 48px)"
+              />
             ))}
           </div>
         </section>
