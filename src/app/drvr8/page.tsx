@@ -22,7 +22,7 @@ export default function Drvr8Page() {
             className="mx-auto h-auto w-full max-w-md"
           />
           <p className="mx-auto mt-5 max-w-xl text-xl leading-relaxed text-[#ded0c2]">
-            Playing the music of R.E.M., from the early IRS years.
+            Seattle’s R.E.M. tribute band, bringing the raw energy of the early I.R.S. years to the stage.
           </p>
           <nav
             aria-label="DRVR.8"
@@ -79,10 +79,7 @@ export default function Drvr8Page() {
           </h2>
           <div className="mt-4 space-y-4 text-left text-base leading-relaxed text-[#ded0c2]">
             <p>
-              DRVR.8 is a Seattle-based retrospective project capturing the raw, enigmatic energy of R.E.M.’s formative years. DRVR.8 focuses on the urgent, guitar-driven period of their 80&apos;s releases on I.R.S Records.
-            </p>
-            <p>
-              The band made its live debut to a packed, electric crowd at the historic Central Saloon in February of 2026. The overwhelming response turned what was intended as a one-off gig into an ongoing project.
+              DRVR.8 made its live debut to a packed crowd at Seattle’s historic Central Saloon in February 2026. What started as a one-off gig became an ongoing project after the crowd’s response.
             </p>
             <p>
               Blending iconic, early alternative anthems with beloved deep cuts, DRVR.8 delivers a high-energy rock-and-roll experience celebrating the roots of college radio.

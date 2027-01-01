@@ -22,7 +22,7 @@ export default function Drvr8ShowsPage() {
             className="mx-auto h-auto w-full max-w-[180px]"
           />
           <p className="mx-auto mt-5 max-w-xl text-xl leading-relaxed text-[#ded0c2]">
-            Playing the music of R.E.M., from the early IRS years.
+            Seattle’s R.E.M. tribute band, bringing the raw energy of the early I.R.S. years to the stage.
           </p>
           <nav
             aria-label="DRVR.8"
