@@ -27,7 +27,7 @@ const songs = [
 
 export default function Drvr8SongsPage() {
   return (
-    <main className="min-h-screen bg-white text-neutral-900">
+    <main className="min-h-screen bg-[#171615] text-[#f3ebdd]">
       <div className="mx-auto max-w-2xl px-6 py-8 sm:py-10">
         <header className="mt-2 text-center sm:mt-4">
           <Image
@@ -39,52 +39,52 @@ export default function Drvr8SongsPage() {
             unoptimized
             className="mx-auto h-auto w-full max-w-[180px]"
           />
-          <p className="mx-auto mt-5 max-w-xl text-xl leading-relaxed text-neutral-700">
+          <p className="mx-auto mt-5 max-w-xl text-xl leading-relaxed text-[#ded0c2]">
             Playing the music of R.E.M., from the early IRS years.
           </p>
           <nav
             aria-label="DRVR.8"
-            className="mt-6 flex flex-wrap items-center justify-center gap-y-2 text-sm text-neutral-500"
+            className="mt-6 flex flex-wrap items-center justify-center gap-y-2 text-sm text-[#c6b5a6]"
           >
             <a
               href="/drvr8"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
             >
               Home
             </a>
-            <span className="mx-1 text-neutral-300">·</span>
+            <span className="mx-1 text-[#a39080]">·</span>
             <a
               href="/drvr8/shows"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
             >
               Shows
             </a>
-            <span className="mx-1 text-neutral-300">·</span>
+            <span className="mx-1 text-[#a39080]">·</span>
             <a
               href="/drvr8/videos"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
             >
               Videos
             </a>
-            <span className="mx-1 text-neutral-300">·</span>
+            <span className="mx-1 text-[#a39080]">·</span>
             <a
               href="/drvr8/photos"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
             >
               Photos
             </a>
-            <span className="mx-1 text-neutral-300">·</span>
+            <span className="mx-1 text-[#a39080]">·</span>
             <a
               href="/drvr8/songs"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
               aria-current="page"
             >
               Songs
             </a>
-            <span className="mx-1 text-neutral-300">·</span>
+            <span className="mx-1 text-[#a39080]">·</span>
             <a
               href="/drvr8/contact"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
             >
               Contact
             </a>
@@ -92,10 +92,10 @@ export default function Drvr8SongsPage() {
         </header>
 
         <section className="mx-auto mt-8 w-full max-w-md">
-          <h1 className="mb-6 text-center text-2xl font-semibold tracking-tight text-[#087f8c]">
+          <h1 className="mb-6 text-center text-2xl font-semibold tracking-tight text-[#f3ebdd]">
             Songs We Play
           </h1>
-          <ol className="list-decimal space-y-3 pl-6 text-base leading-relaxed text-neutral-700">
+          <ol className="list-decimal space-y-3 pl-6 text-base leading-relaxed text-[#ded0c2]">
             {songs.map((song) => (
               <li key={song} className="pl-1">
                 {song}

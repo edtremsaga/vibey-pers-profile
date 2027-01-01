@@ -49,20 +49,20 @@ function VideoEmbed({
         <h2
           className={
             featured
-              ? "text-2xl font-semibold tracking-tight text-[#087f8c]"
-              : "text-xl font-semibold tracking-tight text-[#087f8c]"
+              ? "text-2xl font-semibold tracking-tight text-[#f3ebdd]"
+              : "text-xl font-semibold tracking-tight text-[#f3ebdd]"
           }
         >
           {title}
         </h2>
-        <p className="mt-1 text-base leading-relaxed text-neutral-500">
+        <p className="mt-1 text-base leading-relaxed text-[#c6b5a6]">
           {location}
         </p>
       </div>
       <div
         className={portrait
-          ? "mx-auto aspect-[9/16] w-full max-w-[216px] overflow-hidden bg-neutral-100"
-          : "aspect-video w-full overflow-hidden bg-neutral-100"}
+          ? "mx-auto aspect-[9/16] w-full max-w-[216px] overflow-hidden bg-[#24211f]"
+          : "aspect-video w-full overflow-hidden bg-[#24211f]"}
       >
         <iframe
           src={embedUrl}
@@ -78,7 +78,7 @@ function VideoEmbed({
 
 export default function Drvr8VideosPage() {
   return (
-    <main className="min-h-screen bg-white text-neutral-900">
+    <main className="min-h-screen bg-[#171615] text-[#f3ebdd]">
       <div className="mx-auto max-w-2xl px-6 py-8 sm:py-10">
         <header className="mt-2 text-center sm:mt-4">
           <Image
@@ -92,52 +92,52 @@ export default function Drvr8VideosPage() {
           />
           <nav
             aria-label="DRVR.8"
-            className="mt-6 flex flex-wrap items-center justify-center gap-y-2 text-sm text-neutral-500"
+            className="mt-6 flex flex-wrap items-center justify-center gap-y-2 text-sm text-[#c6b5a6]"
           >
             <a
               href="/drvr8"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
             >
               Home
             </a>
-            <span className="mx-1 text-neutral-300">·</span>
+            <span className="mx-1 text-[#a39080]">·</span>
             <a
               href="/drvr8/shows"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
             >
               Shows
             </a>
-            <span className="mx-1 text-neutral-300">·</span>
+            <span className="mx-1 text-[#a39080]">·</span>
             <a
               href="/drvr8/videos"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
               aria-current="page"
             >
               Videos
             </a>
-            <span className="mx-1 text-neutral-300">·</span>
+            <span className="mx-1 text-[#a39080]">·</span>
             <a
               href="/drvr8/photos"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
             >
               Photos
             </a>
-            <span className="mx-1 text-neutral-300">·</span>
+            <span className="mx-1 text-[#a39080]">·</span>
             <a
               href="/drvr8/songs"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
             >
               Songs
             </a>
-            <span className="mx-1 text-neutral-300">·</span>
+            <span className="mx-1 text-[#a39080]">·</span>
             <a
               href="/drvr8/contact"
-              className="text-[#087f8c] underline underline-offset-4 hover:text-[#a32987]"
+              className="text-[#f28a4b] aria-[current=page]:font-semibold underline underline-offset-4 hover:text-[#ffc39b]"
             >
               Contact
             </a>
           </nav>
-          <h1 className="mt-10 text-4xl font-semibold tracking-tight text-[#087f8c]">
+          <h1 className="mt-10 text-4xl font-semibold tracking-tight text-[#f3ebdd]">
             DRVR.8 Live
           </h1>
         </header>
@@ -146,10 +146,10 @@ export default function Drvr8VideosPage() {
           <div className="space-y-10">
             <section className="space-y-3">
               <div className="text-center">
-                <h2 className="text-xl font-semibold tracking-tight text-[#087f8c]">
+                <h2 className="text-xl font-semibold tracking-tight text-[#f3ebdd]">
                   Orange Crush
                 </h2>
-                <p className="mt-1 text-base leading-relaxed text-neutral-500">
+                <p className="mt-1 text-base leading-relaxed text-[#c6b5a6]">
                   Bar Two Eleven · Bellingham, WA · November 14, 2026
                 </p>
               </div>
